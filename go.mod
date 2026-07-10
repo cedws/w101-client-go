@@ -1,12 +1,12 @@
 module github.com/cedws/w101-client-go
 
-go 1.23
+go 1.25.0
 
 require (
 	github.com/beevik/etree v1.1.0
 	github.com/stretchr/testify v1.4.0
-	golang.org/x/crypto v0.0.0-20190605123033-f99c8df09eb5
-	golang.org/x/text v0.3.2
+	golang.org/x/crypto v0.52.0
+	golang.org/x/text v0.37.0
 )
 
 require (
